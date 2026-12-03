@@ -40,7 +40,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 16 | R | Imposto Seletivo: o que é e quem é atingido | Compartilhe | a fazer |
 | 17 | A | Do WhatsApp à pasta do cliente: como organizar documentos sem digitar nada (pasta post32-whatsapp-pasta) | Salve | agendado 2026-12-03 |
 | 18 | F | Caixa postal do e-CAC e DTE: por que olhar toda semana (pasta post33-caixa-postal) | Salve | agendado 2026-12-04 |
-| 19 | R | Cadastro de produtos: os 4 campos que mais dão erro | Salve | a fazer |
+| 19 | R | Cadastro de produtos: os 4 campos que mais dão erro (pasta post34-cadastro-produtos) | Salve | agendado 2026-12-05 |
 | 20 | E | Bastidores: como a Franco Contabilidade usa robôs no dia a dia | Comente | a fazer |
 | 21 | A | Envio automático de guias: o cliente recebe, você não digita (pasta post14-envio-guias) | Comente GUIA | agendado 2026-11-05 |
 | 22 | R | Simples Nacional na reforma: ficar dentro ou recolher IBS/CBS por fora | Salve | a fazer |
