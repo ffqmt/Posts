@@ -44,7 +44,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 20 | E | Bastidores: como a Franco Contabilidade usa robôs no dia a dia | Comente | a fazer |
 | 21 | A | Envio automático de guias: o cliente recebe, você não digita (pasta post14-envio-guias) | Comente GUIA | agendado 2026-11-05 |
 | 22 | R | Simples Nacional na reforma: ficar dentro ou recolher IBS/CBS por fora | Salve | a fazer |
-| 23 | F | Planejamento de janeiro: o que adiantar ainda em dezembro | Salve | a fazer |
+| 23 | F | Planejamento de janeiro: o que adiantar ainda em dezembro (pasta post35-janeiro-em-dezembro) | Salve | agendado 2026-12-06 |
 | 24 | A | 3 relatórios que o cliente adora receber e dá para gerar sozinho | Comente | a fazer |
 | 25 | R | Nota fiscal em 2026: os campos novos de IBS e CBS | Salve | a fazer |
 | 26 | E | Mito ou verdade: 5 frases sobre a reforma | Comente | a fazer |
