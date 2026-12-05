@@ -45,9 +45,19 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 21 | A | Envio automático de guias: o cliente recebe, você não digita (pasta post14-envio-guias) | Comente GUIA | agendado 2026-11-05 |
 | 22 | R | Simples Nacional na reforma: ficar dentro ou recolher IBS/CBS por fora | Salve | a fazer |
 | 23 | F | Planejamento de janeiro: o que adiantar ainda em dezembro (pasta post35-janeiro-em-dezembro) | Salve | agendado 2026-12-06 |
-| 24 | A | 3 relatórios que o cliente adora receber e dá para gerar sozinho | Comente | a fazer |
+| 24 | A | 3 relatórios que o cliente adora receber e dá para gerar sozinho (pasta post36-relatorios-cliente) | Comente RELATÓRIO | agendado 2026-12-07 |
 | 25 | R | Nota fiscal em 2026: os campos novos de IBS e CBS | Salve | a fazer |
 | 26 | E | Mito ou verdade: 5 frases sobre a reforma | Comente | a fazer |
+| 37 | A | Onboarding de cliente novo: o checklist que sai sozinho do contrato à primeira guia | Comente ONBOARDING | a fazer |
+| 38 | F | Certidão negativa vencendo: como saber antes do cliente precisar | Salve | a fazer |
+| 39 | E | Enquete: quantas horas por semana sua equipe passa no WhatsApp com cliente? | Comente o número | a fazer |
+| 40 | A | Extrato bancário: do PDF do cliente ao lote de importação sem digitar | Comente EXTRATO | a fazer |
+| 41 | F | Fator R mês a mês: por que acompanhar antes do fechamento | Salve | a fazer |
+| 42 | A | Nota fiscal de serviço que se repete todo mês: emitir sem abrir o portal | Comente NOTA | a fazer |
+| 43 | E | Bastidores da Franco Tecnologia: como nasce um robô, do pedido ao painel | Comente | a fazer |
+| 44 | F | Parcelamento atrasado: o que acontece na 3ª parcela em aberto e como o robô avisa | Salve | a fazer |
+| 45 | A | Admissão sem papel: o funcionário manda foto e o cadastro chega conferido | Comente ADMISSÃO | a fazer |
+| 46 | E | Antes e depois: a rotina de um escritório com e sem robôs (números reais, sem nome) | Mande DIAGNÓSTICO | a fazer |
 
 Preferência da Fernanda (30/10): temas que tragam cliente, mostrando o problema que a FrancoTech resolve, com chamada que gere conversa. Evitar reforma tributária genérica, que já está batida; reforma só com ângulo prático para o escritório.
 
