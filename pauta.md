@@ -26,6 +26,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | S2 | S | O que nossos robôs fizeram esta semana, 09 a 16/11 (pasta post27-robos-semana-2026-11-18) | Mande DIAGNÓSTICO | agendado 2026-11-18 |
 | S3 | S | O que nossos robôs fizeram esta semana, 16 a 23/11 (pasta post30-robos-semana-2026-11-25) | Mande DIAGNÓSTICO | agendado 2026-11-25 |
 | S4 | S | O que nossos robôs fizeram esta semana, 23 a 30/11 (pasta post31-robos-semana-2026-12-02) | Mande DIAGNÓSTICO | agendado 2026-12-02 |
+| S5 | S | O que nossos robôs fizeram esta semana, 30/11 a 07/12 (pasta post38-robos-semana-2026-12-09) | Mande DIAGNÓSTICO | agendado 2026-12-09 |
 | 29 | F | O e-CAC acaba em dezembro de 2026: o que o escritório precisa ajustar (pasta post18-fim-ecac) | Compartilhe | agendado 2026-11-08 |
 | 30 | A | Admissão digital: o cliente manda foto dos documentos e o cadastro sai pronto | Comente ADMISSÃO | agendado 2026-11-10 (pasta post19-admissao-digital) |
 | 31 | A | Pedido do cliente no WhatsApp vira tarefa com prazo no painel (pasta post21-whatsapp-tarefa) | Comente PEDIDO | agendado 2026-11-12 |
