@@ -50,7 +50,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 25 | R | Nota fiscal em 2026: os campos novos de IBS e CBS | Salve | a fazer |
 | 26 | E | Mito ou verdade: 5 frases sobre a reforma | Comente | a fazer |
 | 37 | A | Onboarding de cliente novo: o checklist que sai sozinho do contrato à primeira guia (pasta post37-onboarding-cliente) | Comente ONBOARDING | agendado 2026-12-08 |
-| 38 | F | Certidão negativa vencendo: como saber antes do cliente precisar | Salve | a fazer |
+| 38 | F | Certidão negativa vencendo: como saber antes do cliente precisar (pasta post39-certidao-vencendo) | Salve | agendado 2026-12-10 |
 | 39 | E | Enquete: quantas horas por semana sua equipe passa no WhatsApp com cliente? | Comente o número | a fazer |
 | 40 | A | Extrato bancário: do PDF do cliente ao lote de importação sem digitar | Comente EXTRATO | a fazer |
 | 41 | F | Fator R mês a mês: por que acompanhar antes do fechamento | Salve | a fazer |
