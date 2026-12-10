@@ -52,7 +52,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 37 | A | Onboarding de cliente novo: o checklist que sai sozinho do contrato à primeira guia (pasta post37-onboarding-cliente) | Comente ONBOARDING | agendado 2026-12-08 |
 | 38 | F | Certidão negativa vencendo: como saber antes do cliente precisar (pasta post39-certidao-vencendo) | Salve | agendado 2026-12-10 |
 | 39 | E | Enquete: quantas horas por semana sua equipe passa no WhatsApp com cliente? (pasta post40-enquete-whatsapp) | Comente o número | agendado 2026-12-11 |
-| 40 | A | Extrato bancário: do PDF do cliente ao lote de importação sem digitar | Comente EXTRATO | a fazer |
+| 40 | A | Extrato bancário: do PDF do cliente ao lote de importação sem digitar (pasta post41-extrato-sem-digitar) | Comente EXTRATO | agendado 2026-12-12 |
 | 41 | F | Fator R mês a mês: por que acompanhar antes do fechamento | Salve | a fazer |
 | 42 | A | Nota fiscal de serviço que se repete todo mês: emitir sem abrir o portal | Comente NOTA | a fazer |
 | 43 | E | Bastidores da Franco Tecnologia: como nasce um robô, do pedido ao painel | Comente | a fazer |
