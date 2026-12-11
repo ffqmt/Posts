@@ -53,12 +53,22 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 38 | F | Certidão negativa vencendo: como saber antes do cliente precisar (pasta post39-certidao-vencendo) | Salve | agendado 2026-12-10 |
 | 39 | E | Enquete: quantas horas por semana sua equipe passa no WhatsApp com cliente? (pasta post40-enquete-whatsapp) | Comente o número | agendado 2026-12-11 |
 | 40 | A | Extrato bancário: do PDF do cliente ao lote de importação sem digitar (pasta post41-extrato-sem-digitar) | Comente EXTRATO | agendado 2026-12-12 |
-| 41 | F | Fator R mês a mês: por que acompanhar antes do fechamento | Salve | a fazer |
+| 41 | F | Fator R mês a mês: por que acompanhar antes do fechamento (pasta post42-fator-r) | Salve | agendado 2026-12-13 |
 | 42 | A | Nota fiscal de serviço que se repete todo mês: emitir sem abrir o portal | Comente NOTA | a fazer |
 | 43 | E | Bastidores da Franco Tecnologia: como nasce um robô, do pedido ao painel | Comente | a fazer |
 | 44 | F | Parcelamento atrasado: o que acontece na 3ª parcela em aberto e como o robô avisa | Salve | a fazer |
 | 45 | A | Admissão sem papel: o funcionário manda foto e o cadastro chega conferido | Comente ADMISSÃO | a fazer |
 | 46 | E | Antes e depois: a rotina de um escritório com e sem robôs (números reais, sem nome) | Mande DIAGNÓSTICO | a fazer |
+| 47 | A | Folha de pagamento: conferência automática antes de fechar (horas extras, faltas, reajuste) | Comente FOLHA | a fazer |
+| 48 | F | DCTFWeb e eSocial: os 3 descasamentos que mais travam a guia | Salve | a fazer |
+| 49 | E | Enquete: qual rotina mais rouba tempo da sua equipe em janeiro? | Comente o número | a fazer |
+| 50 | A | XML de notas de entrada: baixar da SEFAZ em vez de pedir para o cliente | Comente XML | a fazer |
+| 51 | F | Fechamento anual: o que conferir no balanço antes de entregar ao cliente | Salve | a fazer |
+| 52 | A | Livro de ISS e declaração municipal: o fechamento que sai sozinho | Comente ISS | a fazer |
+| 53 | E | Erro que todo escritório já cometeu (e como o robô evita): 5 histórias sem nome | Comente | a fazer |
+| 54 | A | Pendências na Receita: o robô consulta a carteira inteira toda semana | Comente PENDÊNCIA | a fazer |
+| 55 | F | Pró-labore e distribuição de lucros: o que o escritório deve revisar no início do ano | Salve | a fazer |
+| 56 | A | Do pedido no WhatsApp à nota emitida: o caminho sem abrir portal | Comente NOTA | a fazer |
 
 Preferência da Fernanda (30/10): temas que tragam cliente, mostrando o problema que a FrancoTech resolve, com chamada que gere conversa. Evitar reforma tributária genérica, que já está batida; reforma só com ângulo prático para o escritório.
 
