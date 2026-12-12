@@ -54,8 +54,8 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 39 | E | Enquete: quantas horas por semana sua equipe passa no WhatsApp com cliente? (pasta post40-enquete-whatsapp) | Comente o número | agendado 2026-12-11 |
 | 40 | A | Extrato bancário: do PDF do cliente ao lote de importação sem digitar (pasta post41-extrato-sem-digitar) | Comente EXTRATO | agendado 2026-12-12 |
 | 41 | F | Fator R mês a mês: por que acompanhar antes do fechamento (pasta post42-fator-r) | Salve | agendado 2026-12-13 |
-| 42 | A | Nota fiscal de serviço que se repete todo mês: emitir sem abrir o portal | Comente NOTA | a fazer |
-| 43 | E | Bastidores da Franco Tecnologia: como nasce um robô, do pedido ao painel | Comente | a fazer |
+| 42 | A | Nota fiscal de serviço que se repete todo mês: emitir sem abrir o portal | Comente NOTA | pulado (repete o tema 32, pasta post22-nota-recorrente) |
+| 43 | E | Bastidores da Franco Tecnologia: como nasce um robô, do pedido ao painel (pasta post43-como-nasce-robo) | Comente | agendado 2026-12-14 |
 | 44 | F | Parcelamento atrasado: o que acontece na 3ª parcela em aberto e como o robô avisa | Salve | a fazer |
 | 45 | A | Admissão sem papel: o funcionário manda foto e o cadastro chega conferido | Comente ADMISSÃO | a fazer |
 | 46 | E | Antes e depois: a rotina de um escritório com e sem robôs (números reais, sem nome) | Mande DIAGNÓSTICO | a fazer |
