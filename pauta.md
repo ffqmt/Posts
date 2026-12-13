@@ -56,7 +56,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 41 | F | Fator R mês a mês: por que acompanhar antes do fechamento (pasta post42-fator-r) | Salve | agendado 2026-12-13 |
 | 42 | A | Nota fiscal de serviço que se repete todo mês: emitir sem abrir o portal | Comente NOTA | pulado (repete o tema 32, pasta post22-nota-recorrente) |
 | 43 | E | Bastidores da Franco Tecnologia: como nasce um robô, do pedido ao painel (pasta post43-como-nasce-robo) | Comente | agendado 2026-12-14 |
-| 44 | F | Parcelamento atrasado: o que acontece na 3ª parcela em aberto e como o robô avisa | Salve | a fazer |
+| 44 | F | Parcelamento atrasado: o que acontece na 3ª parcela em aberto e como o robô avisa (pasta post44-parcelamento-atrasado) | Salve | agendado 2026-12-15 |
 | 45 | A | Admissão sem papel: o funcionário manda foto e o cadastro chega conferido | Comente ADMISSÃO | a fazer |
 | 46 | E | Antes e depois: a rotina de um escritório com e sem robôs (números reais, sem nome) | Mande DIAGNÓSTICO | a fazer |
 | 47 | A | Folha de pagamento: conferência automática antes de fechar (horas extras, faltas, reajuste) | Comente FOLHA | a fazer |
