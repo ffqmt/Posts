@@ -58,9 +58,9 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 42 | A | Nota fiscal de serviço que se repete todo mês: emitir sem abrir o portal | Comente NOTA | pulado (repete o tema 32, pasta post22-nota-recorrente) |
 | 43 | E | Bastidores da Franco Tecnologia: como nasce um robô, do pedido ao painel (pasta post43-como-nasce-robo) | Comente | agendado 2026-12-14 |
 | 44 | F | Parcelamento atrasado: o que acontece na 3ª parcela em aberto e como o robô avisa (pasta post44-parcelamento-atrasado) | Salve | agendado 2026-12-15 |
-| 45 | A | Admissão sem papel: o funcionário manda foto e o cadastro chega conferido | Comente ADMISSÃO | a fazer |
+| 45 | A | Admissão sem papel: o funcionário manda foto e o cadastro chega conferido | Comente ADMISSÃO | pulado (repete o tema 30, pasta post19-admissao-digital) |
 | 46 | E | Antes e depois: a rotina de um escritório com e sem robôs (números reais, sem nome) | Mande DIAGNÓSTICO | a fazer |
-| 47 | A | Folha de pagamento: conferência automática antes de fechar (horas extras, faltas, reajuste) | Comente FOLHA | a fazer |
+| 47 | A | Folha de pagamento: conferência automática antes de fechar (horas extras, faltas, reajuste) (pasta post46-conferencia-folha) | Comente FOLHA | agendado 2026-12-17 |
 | 48 | F | DCTFWeb e eSocial: os 3 descasamentos que mais travam a guia | Salve | a fazer |
 | 49 | E | Enquete: qual rotina mais rouba tempo da sua equipe em janeiro? | Comente o número | a fazer |
 | 50 | A | XML de notas de entrada: baixar da SEFAZ em vez de pedir para o cliente | Comente XML | a fazer |
