@@ -61,7 +61,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 45 | A | Admissão sem papel: o funcionário manda foto e o cadastro chega conferido | Comente ADMISSÃO | pulado (repete o tema 30, pasta post19-admissao-digital) |
 | 46 | E | Antes e depois: a rotina de um escritório com e sem robôs (números reais, sem nome) | Mande DIAGNÓSTICO | a fazer |
 | 47 | A | Folha de pagamento: conferência automática antes de fechar (horas extras, faltas, reajuste) (pasta post46-conferencia-folha) | Comente FOLHA | agendado 2026-12-17 |
-| 48 | F | DCTFWeb e eSocial: os 3 descasamentos que mais travam a guia | Salve | a fazer |
+| 48 | F | DCTFWeb e eSocial: os 3 descasamentos que mais travam a guia (pasta post47-dctfweb-esocial) | Salve | agendado 2026-12-18 |
 | 49 | E | Enquete: qual rotina mais rouba tempo da sua equipe em janeiro? | Comente o número | a fazer |
 | 50 | A | XML de notas de entrada: baixar da SEFAZ em vez de pedir para o cliente | Comente XML | a fazer |
 | 51 | F | Fechamento anual: o que conferir no balanço antes de entregar ao cliente | Salve | a fazer |
