@@ -64,7 +64,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 48 | F | DCTFWeb e eSocial: os 3 descasamentos que mais travam a guia (pasta post47-dctfweb-esocial) | Salve | agendado 2026-12-18 |
 | 49 | E | Enquete: qual rotina mais rouba tempo da sua equipe em janeiro? (pasta post48-enquete-janeiro) | Comente o número | agendado 2026-12-19 |
 | 50 | A | XML de notas de entrada: baixar da SEFAZ em vez de pedir para o cliente (pasta post49-xml-entrada) | Comente XML | agendado 2026-12-20 |
-| 51 | F | Fechamento anual: o que conferir no balanço antes de entregar ao cliente | Salve | a fazer |
+| 51 | F | Fechamento anual: o que conferir no balanço antes de entregar ao cliente (pasta post50-fechamento-anual) | Salve | agendado 2026-12-21 |
 | 52 | A | Livro de ISS e declaração municipal: o fechamento que sai sozinho | Comente ISS | a fazer |
 | 53 | E | Erro que todo escritório já cometeu (e como o robô evita): 5 histórias sem nome | Comente | a fazer |
 | 54 | A | Pendências na Receita: o robô consulta a carteira inteira toda semana | Comente PENDÊNCIA | a fazer |
