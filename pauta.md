@@ -67,7 +67,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 50 | A | XML de notas de entrada: baixar da SEFAZ em vez de pedir para o cliente (pasta post49-xml-entrada) | Comente XML | agendado 2026-12-20 |
 | 51 | F | Fechamento anual: o que conferir no balanço antes de entregar ao cliente (pasta post50-fechamento-anual) | Salve | agendado 2026-12-21 |
 | 52 | A | Livro de ISS e declaração municipal: o fechamento que sai sozinho (pasta post51-livro-iss) | Comente ISS | agendado 2026-12-22 |
-| 53 | E | Erro que todo escritório já cometeu (e como o robô evita): 5 histórias sem nome | Comente | a fazer |
+| 53 | E | Erro que todo escritório já cometeu (e como o robô evita): 5 histórias sem nome (pasta post53-erros-escritorio) | Comente | agendado 2026-12-24 |
 | 54 | A | Pendências na Receita: o robô consulta a carteira inteira toda semana | Comente PENDÊNCIA | a fazer |
 | 55 | F | Pró-labore e distribuição de lucros: o que o escritório deve revisar no início do ano | Salve | a fazer |
 | 56 | A | Do pedido no WhatsApp à nota emitida: o caminho sem abrir portal | Comente NOTA | a fazer |
