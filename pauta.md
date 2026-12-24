@@ -69,7 +69,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 52 | A | Livro de ISS e declaração municipal: o fechamento que sai sozinho (pasta post51-livro-iss) | Comente ISS | agendado 2026-12-22 |
 | 53 | E | Erro que todo escritório já cometeu (e como o robô evita): 5 histórias sem nome (pasta post53-erros-escritorio) | Comente | agendado 2026-12-24 |
 | 54 | A | Pendências na Receita: o robô consulta a carteira inteira toda semana (pasta post54-pendencias-receita) | Comente PENDÊNCIA | agendado 2026-12-25 |
-| 55 | F | Pró-labore e distribuição de lucros: o que o escritório deve revisar no início do ano | Salve | a fazer |
+| 55 | F | Pró-labore e distribuição de lucros: o que o escritório deve revisar no início do ano (pasta post55-prolabore-lucros) | Salve | agendado 2026-12-26 |
 | 56 | A | Do pedido no WhatsApp à nota emitida: o caminho sem abrir portal | Comente NOTA | a fazer |
 | 57 | F | IRPF dos sócios: o que conferir nos informes antes de março para não cair na malha | Salve | a fazer |
 | 58 | E | Enquete: quantas declarações de IRPF o seu escritório faz por ano? | Comente o número | a fazer |
