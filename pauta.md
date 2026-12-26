@@ -71,9 +71,9 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 54 | A | Pendências na Receita: o robô consulta a carteira inteira toda semana (pasta post54-pendencias-receita) | Comente PENDÊNCIA | agendado 2026-12-25 |
 | 55 | F | Pró-labore e distribuição de lucros: o que o escritório deve revisar no início do ano (pasta post55-prolabore-lucros) | Salve | agendado 2026-12-26 |
 | 56 | A | Do pedido no WhatsApp à nota emitida: o caminho sem abrir portal | Comente NOTA | pulado (repete o tema 31, pasta post21-whatsapp-tarefa) |
-| 57 | F | IRPF dos sócios: o que conferir nos informes antes de março para não cair na malha | Salve | a fazer |
+| 57 | F | IRPF dos sócios: o que conferir nos informes antes de março para não cair na malha (pasta post57-irpf-socios; junta o tema 59) | Salve | agendado 2026-12-28 |
 | 58 | E | Enquete: quantas declarações de IRPF o seu escritório faz por ano? (pasta post56-enquete-irpf) | Comente o número | agendado 2026-12-27 |
-| 59 | A | Informes de rendimentos e recibos de pró-labore gerados em lote para todos os sócios | Comente INFORME | a fazer |
+| 59 | A | Informes de rendimentos e recibos de pró-labore gerados em lote para todos os sócios | Comente INFORME | pulado (coberto pelo tema 57, pasta post57-irpf-socios) |
 | 60 | F | Calendário do 1º trimestre: DEFIS, declarações anuais e o que vence antes do carnaval | Salve | a fazer |
 | 61 | A | Honorários sem planilha: boleto, lembrete e baixa automática do pagamento | Comente HONORÁRIO | a fazer |
 | 62 | F | Quanto custa uma hora da sua equipe (e por que isso decide o que automatizar primeiro) | Salve | a fazer |
