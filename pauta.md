@@ -78,7 +78,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 60 | F | Calendário do 1º trimestre: DEFIS, declarações anuais e o que vence antes do carnaval | Salve | a fazer |
 | 61 | A | Honorários sem planilha: boleto, lembrete e baixa automática do pagamento (pasta post58-honorarios) | Comente HONORÁRIO | agendado 2026-12-29 |
 | 62 | F | Quanto custa uma hora da sua equipe (e por que isso decide o que automatizar primeiro) | Salve | a fazer |
-| 63 | A | Certificados digitais da carteira: um painel com o vencimento de todos | Comente CERTIFICADO | a fazer |
+| 63 | A | Certificados digitais da carteira: um painel com o vencimento de todos (pasta post60-certificados) | Comente CERTIFICADO | agendado 2026-12-31 |
 | 64 | E | Mito ou verdade: 5 frases sobre automação em escritório contábil | Comente | a fazer |
 | 65 | A | Conciliação de cartão e maquininha: vendas contra recebimentos sem digitar | Comente CARTÃO | a fazer |
 | 66 | E | Pergunta para 2027: qual rotina você automatizaria primeiro? | Comente | a fazer |
