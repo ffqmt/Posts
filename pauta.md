@@ -81,7 +81,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 63 | A | Certificados digitais da carteira: um painel com o vencimento de todos (pasta post60-certificados) | Comente CERTIFICADO | agendado 2026-12-31 |
 | 64 | E | Mito ou verdade: 5 frases sobre automação em escritório contábil | Comente | a fazer |
 | 65 | A | Conciliação de cartão e maquininha: vendas contra recebimentos sem digitar | Comente CARTÃO | a fazer |
-| 66 | E | Pergunta para 2027: qual rotina você automatizaria primeiro? | Comente | a fazer |
+| 66 | E | Pergunta para 2027: qual rotina você automatizaria primeiro? (pasta post61-pergunta-2027) | Comente | agendado 2027-01-01 |
 
 Preferência da Fernanda (30/10): temas que tragam cliente, mostrando o problema que a FrancoTech resolve, com chamada que gere conversa. Evitar reforma tributária genérica, que já está batida; reforma só com ângulo prático para o escritório.
 
