@@ -80,8 +80,18 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 62 | F | Quanto custa uma hora da sua equipe (e por que isso decide o que automatizar primeiro) | Salve | a fazer |
 | 63 | A | Certificados digitais da carteira: um painel com o vencimento de todos (pasta post60-certificados) | Comente CERTIFICADO | agendado 2026-12-31 |
 | 64 | E | Mito ou verdade: 5 frases sobre automação em escritório contábil | Comente | a fazer |
-| 65 | A | Conciliação de cartão e maquininha: vendas contra recebimentos sem digitar | Comente CARTÃO | a fazer |
+| 65 | A | Conciliação de cartão e maquininha: vendas contra recebimentos sem digitar (pasta post62-conciliacao-cartao) | Comente CARTÃO | agendado 2027-01-02 |
 | 66 | E | Pergunta para 2027: qual rotina você automatizaria primeiro? (pasta post61-pergunta-2027) | Comente | agendado 2027-01-01 |
+| 67 | A | Caixa postal do e-CAC e do Domicílio Tributário: um robô lendo as mensagens da carteira toda | Comente CAIXA | a fazer |
+| 68 | F | Folha de janeiro: o que muda na virada do ano (salário mínimo, tabelas, férias coletivas) e como conferir | Salve | a fazer |
+| 69 | E | Enquete: quantas maquininhas de cartão tem o seu maior cliente de varejo? | Comente o número | a fazer |
+| 70 | A | Onboarding de cliente novo: checklist de acessos, procurações e certificados que se monta sozinho | Comente CHECKLIST | a fazer |
+| 71 | F | Sem movimento não é sem obrigação: o que conferir nas empresas paradas da carteira | Salve | a fazer |
+| 72 | A | Relatório mensal para o cliente: faturamento, impostos e pendências num PDF automático | Comente RELATÓRIO | a fazer |
+| 73 | E | Bastidores: como um robô baixa notas da SEFAZ e confere com o total do portal (sem nome de cliente) | Mande DIAGNÓSTICO | a fazer |
+| 74 | A | Parcelamentos da carteira: guia do mês gerada e enviada sem ninguém entrar no portal | Comente PARCELA | a fazer |
+| 75 | F | Lucro Presumido ou Simples para 2027: os números que o cliente precisa trazer antes da opção | Salve | a fazer |
+| 76 | E | Mito ou verdade: “robô substitui o contador” | Comente | a fazer |
 
 Preferência da Fernanda (30/10): temas que tragam cliente, mostrando o problema que a FrancoTech resolve, com chamada que gere conversa. Evitar reforma tributária genérica, que já está batida; reforma só com ângulo prático para o escritório.
 
