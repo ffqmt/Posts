@@ -77,7 +77,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 59 | A | Informes de rendimentos e recibos de pró-labore gerados em lote para todos os sócios | Comente INFORME | pulado (coberto pelo tema 57, pasta post57-irpf-socios) |
 | 60 | F | Calendário do 1º trimestre: DEFIS, declarações anuais e o que vence antes do carnaval | Salve | a fazer |
 | 61 | A | Honorários sem planilha: boleto, lembrete e baixa automática do pagamento (pasta post58-honorarios) | Comente HONORÁRIO | agendado 2026-12-29 |
-| 62 | F | Quanto custa uma hora da sua equipe (e por que isso decide o que automatizar primeiro) | Salve | a fazer |
+| 62 | F | Quanto custa uma hora da sua equipe (e por que isso decide o que automatizar primeiro) (pasta post63-custo-da-hora) | Salve | agendado 2027-01-03 |
 | 63 | A | Certificados digitais da carteira: um painel com o vencimento de todos (pasta post60-certificados) | Comente CERTIFICADO | agendado 2026-12-31 |
 | 64 | E | Mito ou verdade: 5 frases sobre automação em escritório contábil | Comente | a fazer |
 | 65 | A | Conciliação de cartão e maquininha: vendas contra recebimentos sem digitar (pasta post62-conciliacao-cartao) | Comente CARTÃO | agendado 2027-01-02 |
