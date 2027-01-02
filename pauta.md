@@ -82,7 +82,7 @@ Pilares, em rodízio para não repetir assunto em dias seguidos:
 | 64 | E | Mito ou verdade: 5 frases sobre automação em escritório contábil | Comente | a fazer |
 | 65 | A | Conciliação de cartão e maquininha: vendas contra recebimentos sem digitar (pasta post62-conciliacao-cartao) | Comente CARTÃO | agendado 2027-01-02 |
 | 66 | E | Pergunta para 2027: qual rotina você automatizaria primeiro? (pasta post61-pergunta-2027) | Comente | agendado 2027-01-01 |
-| 67 | A | Caixa postal do e-CAC e do Domicílio Tributário: um robô lendo as mensagens da carteira toda | Comente CAIXA | a fazer |
+| 67 | A | Caixas postais da Receita, SEFAZ e prefeitura: um robô lendo as mensagens da carteira toda (pasta post64-caixas-postais) | Comente CAIXA | agendado 2027-01-04 |
 | 68 | F | Folha de janeiro: o que muda na virada do ano (salário mínimo, tabelas, férias coletivas) e como conferir | Salve | a fazer |
 | 69 | E | Enquete: quantas maquininhas de cartão tem o seu maior cliente de varejo? | Comente o número | a fazer |
 | 70 | A | Onboarding de cliente novo: checklist de acessos, procurações e certificados que se monta sozinho | Comente CHECKLIST | a fazer |
